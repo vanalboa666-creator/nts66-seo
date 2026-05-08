@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:ju11.co)",
+      "WebFetch(domain:facai.bet)",
+      "WebFetch(domain:www.ky-sport.com)",
+      "WebFetch(domain:sites.google.com)",
+      "Bash(ls \"C:\\\\Users\\\\kgmas\\\\Desktop\\\\SEO\\\\.claude\" 2>/dev/null || mkdir -p \"C:\\\\Users\\\\kgmas\\\\Desktop\\\\SEO\\\\.claude\")",
+      "mcp__Claude_Preview__preview_start",
+      "mcp__Claude_in_Chrome__list_connected_browsers",
+      "PowerShell(node --version 2>&1)"
+    ]
+  }
+}
